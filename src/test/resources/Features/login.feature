@@ -9,5 +9,5 @@ Then i should login with "<result>"
 
 Examples:
 |username |password |result |
-|Akash A |akash123 |success |
+|Asish |asish123 |success |
 |user |euiwe |failure |
